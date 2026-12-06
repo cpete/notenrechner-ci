@@ -5,7 +5,7 @@ on:
   workflow_dispatch:        # erlaubt manuelles Starten im Reiter "Actions"
 
 jobs:
- lint:
+  lint:
     runs-on: ubuntu-latest
     steps:
       - name: Code auschecken
