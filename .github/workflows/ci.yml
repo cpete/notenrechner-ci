@@ -5,6 +5,15 @@ on:
   workflow_dispatch:        # erlaubt manuelles Starten im Reiter "Actions"
 
 jobs:
+ lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm install
+      - run: npm run lint
   test:
     runs-on: ubuntu-latest
     steps:
