@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { gewichteterSchnitt, istBestanden } from "../src/notenrechner";
+import { gewichteterSchnitt, istBestanden, notenstufe } from "../src/notenrechner";
 
 describe("gewichteterSchnitt", () => {
   it("berechnet bei gleicher Gewichtung den einfachen Durchschnitt", () => {
